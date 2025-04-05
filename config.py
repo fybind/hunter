@@ -33,7 +33,7 @@ HEROKU_API_KEY = os.environ.get("HEROKU_API_KEY", None)
 UPSTREAM_BRANCH = os.environ.get("UPSTREAM_BRANCH", "master")
 
 # Database
-DB_URI = os.environ.get("DATABASE_URL", "postgres://avnadmin:AVNS_ISASKsPTuH5Qas6wj66@pg-3e2fe3d7-lullaby-ea3b.j.aivencloud.com:17332/defaultdb?sslmode=require")
+DB_URI = os.environ.get("DATABASE_URL", "postgres://avnadmin:AVNS_ISASKsPTuH5Qas6wj66@pg-3e2fe3d7-lullaby-ea3b.j.aivencloud.com:17332/defaultdb?sslmode=require ")
 
 # ID dari Channel Atau Group Untuk Wajib Subscribenya
 FORCE_SUB_CHANNEL = int(os.environ.get("FORCE_SUB_CHANNEL", "0"))
